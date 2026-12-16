@@ -1,0 +1,5 @@
+model,selection_eligible,cv_macro_f1_rank,macro_f1_mean,macro_f1_std,selected
+dummy_most_frequent,False,,0.2219828617266537,0.00016914412809771568,False
+random_forest,True,3.0,0.44429957119149266,0.0054578780914055856,False
+mlp_32,True,2.0,0.44826739423145445,0.03737018793877599,False
+mlp_64_32,True,1.0,0.4563726041080972,0.02116309322770034,True

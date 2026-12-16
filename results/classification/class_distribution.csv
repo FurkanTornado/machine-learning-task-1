@@ -1,0 +1,10 @@
+split,class,count,proportion
+train,Dropout,995,0.3212786567646109
+train,Enrolled,556,0.17952857604133032
+train,Graduate,1546,0.49919276719405875
+validation,Dropout,213,0.3207831325301205
+validation,Enrolled,119,0.17921686746987953
+validation,Graduate,332,0.5
+test,Dropout,213,0.3212669683257919
+test,Enrolled,119,0.1794871794871795
+test,Graduate,331,0.49924585218702866
